@@ -1,0 +1,9 @@
+{
+  "project": "lazy-download-organizer",
+  "description": "Python automation script for organizing Downloads folder. Created for AI for Bharat Week 2: Lazy Automation.",
+  "language": "python",
+  "author": "kiro",
+  "version": "1.0.0",
+  "createdWith": "manual-setup",
+  "kiroCompatible": true
+}
